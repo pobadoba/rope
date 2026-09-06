@@ -7,7 +7,8 @@ public enum EObstacleType
     MoveAsteroid,
     TrashBundle,
     Magneticfield,
-    SleepingMonster
+    SleepingMonster,
+    Laser
 }
 
 public enum EEffectToPlayer
@@ -28,10 +29,10 @@ public enum EEffectToRope
 
 public class ObstacleInfo : MonoBehaviour
 {
-    [SerializeField] string obstacleId;
-    [SerializeField] EObstacleType obstacleType;
-    [SerializeField] EEffectToPlayer effectToPlayer;
-    [SerializeField] EEffectToRope effectToRope;
+    [SerializeField] private string obstacleId;
+    [SerializeField] private EObstacleType obstacleType;
+    [SerializeField] private EEffectToPlayer effectToPlayer;
+    [SerializeField] private EEffectToRope effectToRope;
 
     public string Id => obstacleId;
     public EObstacleType Type => obstacleType;
@@ -42,5 +43,4 @@ public class ObstacleInfo : MonoBehaviour
     {
         gameObject.SetActive(enable);
     }
-
 }
